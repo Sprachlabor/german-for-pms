@@ -3,260 +3,132 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>German for PMs – Monthly Briefing – Sprachlabor</title>
-  <meta name="description" content="German for PMs – Monthly Briefing>
-  <link rel="stylesheet" href="css/styles.css">
-</head>
-<body>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>German for PMs – Monthly Briefing</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <link rel="icon" href="favicon.ico">
-<link rel="icon" type="image/png" href="favicon.png">
+  <meta name="description" content="German for PMs – Monthly Briefing">
+
+  <link rel="icon" href="favicon.ico">
+  <link rel="icon" type="image/png" href="favicon.png">
+
   <style>
     body {
-      font-family: Arial, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       margin: 0;
-      background-color: #f9fafb;
+      background: linear-gradient(180deg, #f9fafb 0%, #eef2ff 100%);
       color: #1f2937;
     }
+
     .container {
-      max-width: 700px;
-      margin: 80px auto;
-      padding: 20px;
+      max-width: 720px;
+      margin: 100px auto;
+      padding: 24px;
       text-align: center;
     }
+
     h1 {
-      font-size: 2rem;
+      font-size: 2.4rem;
       color: #1F3A93;
     }
+
     h2 {
-      font-size: 1.3rem;
       color: #1F3A93;
     }
-    p {
-      font-size: 1.1rem;
-      line-height: 1.6;
+
+    .subtitle {
+      font-size: 1.2rem;
+      color: #374151;
     }
+
     .box {
       background: white;
-      padding: 30px;
-      border-radius: 12px;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+      padding: 35px;
+      border-radius: 16px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.06);
       margin-top: 30px;
     }
+
     ul {
       text-align: left;
-      margin: 20px auto;
       max-width: 500px;
+      margin: 25px auto;
     }
-    button {
-      background-color: #1F3A93;
-      color: white;
-      border: none;
-      padding: 15px 25px;
-      font-size: 1rem;
-      border-radius: 8px;
-      cursor: pointer;
+
+    li {
+      margin-bottom: 12px;
     }
-    button:hover {
-      background-color: #162d6e;
-    }
+
     .small {
       font-size: 0.9rem;
       color: #6b7280;
-      margin-top: 15px;
     }
+
     .whatsapp-link {
-  display: inline-block;
-  margin-top: 10px;
-  font-size: 0.95rem;
-  color: #16a34a;
-  text-decoration: none;
-  font-weight: 500;
-}
+      color: #16a34a;
+      text-decoration: none;
+    }
 
-.whatsapp-link:hover {
-  text-decoration: underline;
-}
-/* Base */
-body {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  margin: 0;
-  background: linear-gradient(180deg, #f9fafb 0%, #eef2ff 100%);
-  color: #1f2937;
-}
+    .fade-in {
+      opacity: 0;
+      transform: translateY(15px);
+      animation: fadeIn 0.8s ease forwards;
+    }
 
-/* Layout */
-.container {
-  max-width: 720px;
-  margin: 100px auto;
-  padding: 24px;
-  text-align: center;
-}
-
-/* Typography */
-h1 {
-  font-size: 2.4rem;
-  margin-bottom: 10px;
-  color: #1F3A93;
-  letter-spacing: -0.5px;
-}
-
-.subtitle {
-  font-size: 1.2rem;
-  color: #374151;
-  margin-bottom: 30px;
-}
-
-/* Card */
-.box {
-  background: #ffffff;
-  padding: 35px;
-  border-radius: 16px;
-  box-shadow: 0 20px 40px rgba(0,0,0,0.06);
-  margin-top: 30px;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.box:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 25px 50px rgba(0,0,0,0.08);
-}
-
-/* List */
-ul {
-  text-align: left;
-  margin: 25px auto;
-  max-width: 500px;
-  padding-left: 20px;
-}
-
-li {
-  margin-bottom: 12px;
-  line-height: 1.5;
-}
-
-/* Form */
-input[type="email"] {
-  padding: 14px;
-  width: 75%;
-  border-radius: 8px;
-  border: 1px solid #d1d5db;
-  font-size: 1rem;
-  transition: border 0.2s ease, box-shadow 0.2s ease;
-}
-
-input[type="email"]:focus {
-  outline: none;
-  border-color: #1F3A93;
-  box-shadow: 0 0 0 3px rgba(31,58,147,0.15);
-}
-
-/* Button */
-button {
-  background: linear-gradient(135deg, #1F3A93, #3b82f6);
-  color: white;
-  border: none;
-  padding: 14px 28px;
-  font-size: 1rem;
-  border-radius: 10px;
-  cursor: pointer;
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
-}
-
-button:hover {
-  transform: translateY(-1px);
-  box-shadow: 0 10px 20px rgba(31,58,147,0.25);
-}
-
-/* Small text */
-.small {
-  font-size: 0.9rem;
-  color: #6b7280;
-  margin-top: 15px;
-}
-
-/* Fade-in animation */
-.fade-in {
-  opacity: 0;
-  transform: translateY(15px);
-  animation: fadeIn 0.8s ease forwards;
-}
-
-@keyframes fadeIn {
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
   </style>
 </head>
 
 <body>
   <div class="container">
-    <h2 class="fade-in">Run your projects in German – with confidence</h2>
-  <h1 class="fade-in">German for PMs – Monthly Briefing</h1>
 
-<p class="subtitle fade-in">
-  Practical German for real project situations.<br>
-  Clear, structured, and immediately usable.
-</p>
-<p><strong>What you’ll actually use at work.</strong></p>
-<div class="box fade-in">
+    <h2 class="fade-in">Run your projects in German – with confidence</h2>
+
+    <h1 class="fade-in">German for PMs – Monthly Briefing</h1>
+
+    <p class="subtitle fade-in">
+      Practical German for real project situations.<br>
+      Clear, structured, and immediately usable.
+    </p>
+
+    <div class="box fade-in">
+
       <p><strong>Once a month, you’ll receive:</strong></p>
 
       <ul>
-      <li>✔ How to speak clearly in meetings & with stakeholders</li>
-<li>✔ Typical mistakes – and how to avoid them</li>
-<li>✔ Short, focused exercises for real situations</li>
+        <li>✔ Speak clearly in meetings & with stakeholders</li>
+        <li>✔ Typical mistakes – and how to avoid them</li>
+        <li>✔ Short exercises for real situations</li>
       </ul>
 
-      <!-- MailerLite Embed Form -->
-      <div>
-        <!-- Replace this with your MailerLite embed code -->
-        <form action="YOUR_MAILERLITE_FORM_ACTION" method="post">
-          <input type="email" name="email" placeholder="Your email address" required style="padding:12px; width:70%; border-radius:6px; border:1px solid #ccc;">
-          <br><br>
-          <button type="submit">Join the Briefing</button>
-        </form>
-      </div>
+      <form>
+        <input type="email" placeholder="Your email address" required>
+        <br><br>
+        <button type="submit">Join the Briefing</button>
+      </form>
 
-      <p class="small">
-        No spam. Unsubscribe anytime.
-      </p>
+      <p class="small">No spam. Unsubscribe anytime.</p>
+
     </div>
 
- <p class="small">
-  Prefer short, frequent tips?
-</p>
+    <p class="small">Prefer short tips?</p>
 
-<a href="https://chat.whatsapp.com/I0v8HUXQvMQKbWB0zXJuIr" target="_blank" class="whatsapp-link">
-  → Join the WhatsApp channel (3x/week)
-</a>
-    </div>
-    <script>
-  // Fade-in on load
-  document.addEventListener("DOMContentLoaded", () => {
-    document.querySelectorAll('.fade-in').forEach((el, i) => {
-      el.style.animationDelay = (i * 0.2) + "s";
+    <a class="whatsapp-link" href="https://chat.whatsapp.com/I0v8HUXQvMQKbWB0zXJuIr" target="_blank">
+      → Join WhatsApp (3x/week)
+    </a>
+
+  </div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      document.querySelectorAll('.fade-in').forEach((el, i) => {
+        el.style.animationDelay = (i * 0.2) + "s";
+      });
     });
-  });
+  </script>
 
-  // Simple email validation feedback
-  const form = document.querySelector("form");
-  const emailInput = document.querySelector("input[type='email']");
-
-  form.addEventListener("submit", function(e) {
-    if (!emailInput.value.includes("@")) {
-      e.preventDefault();
-      emailInput.style.borderColor = "red";
-      emailInput.placeholder = "Please enter a valid email";
-    }
-  });
-</script>
 </body>
 </html>
